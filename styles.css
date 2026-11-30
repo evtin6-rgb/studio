@@ -429,6 +429,7 @@ body{font-size:17px}
 .try-list{grid-template-columns:1fr}
 .steps{grid-template-columns:1fr}
 .case-text{margin:-24px 0 0}
+.price-cards{grid-template-columns:minmax(0,1fr)}
 .pcard .amount{white-space:normal}
 footer{flex-direction:column}
 }
