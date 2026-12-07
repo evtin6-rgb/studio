@@ -304,13 +304,13 @@ background:linear-gradient(160deg,rgba(255,255,255,.72),rgba(255,255,255,.38));-
 .orbs i:nth-child(2){width:34vw;height:34vw;right:-6vw;top:30%;background:rgba(168,75,42,.55)}
 .orbs i:nth-child(3){width:30vw;height:30vw;left:38%;bottom:-12vw;background:#3b6b52}
 .prices h2,.price-cards,.price-notes{position:relative;z-index:1}
-.price-cards{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:clamp(14px,1.6vw,24px);align-items:stretch}
+.price-cards{display:grid;grid-template-columns:minmax(0,1.15fr) repeat(2,minmax(0,1fr));gap:clamp(14px,1.6vw,24px);align-items:stretch}
 .pcard{border-radius:28px;padding:clamp(26px,2.6vw,40px);display:flex;flex-direction:column}
 .pcard h3{font-size:clamp(21px,1.7vw,25px);margin-bottom:20px}
-.pcard .amount{font-size:clamp(40px,3.8vw,58px);font-weight:800;letter-spacing:-.04em;line-height:1;margin:0 0 22px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pcard .amount{font-size:clamp(40px,3.8vw,58px);font-weight:800;letter-spacing:-.04em;line-height:1;margin:0 0 22px;font-variant-numeric:tabular-nums}
 .pcard .from{font-size:.4em;font-weight:600;letter-spacing:0;color:var(--on-dark-2);vertical-align:.5em}
 .pcard p{color:var(--on-dark);font-size:16px}
-.pcard .btn{margin-top:auto;align-self:flex-start}
+.pcard .btn{margin-top:auto;align-self:flex-start;max-width:100%;text-align:center}
 .pcard-main{border-color:rgba(217,132,95,.55);background:linear-gradient(160deg,rgba(217,132,95,.22),rgba(255,255,255,.05) 50%,rgba(255,255,255,.08))}
 .price-notes{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:var(--gap);margin-top:clamp(40px,4vw,64px);padding-top:32px;border-top:1px solid var(--line-d)}
 .price-promise{font-weight:800;font-size:clamp(20px,1.7vw,26px);letter-spacing:-.02em;margin:0}
@@ -390,7 +390,7 @@ footer p{margin:0}
 .nf .btn{margin-top:16px;align-self:flex-start}
 
 @media (max-width:1100px){
-.price-cards{grid-template-columns:1fr 1fr}
+.price-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
 .pcard-main{grid-column:1/-1}
 }
 @media (max-width:980px){
@@ -430,7 +430,6 @@ body{font-size:17px}
 .steps{grid-template-columns:1fr}
 .case-text{margin:-24px 0 0}
 .price-cards{grid-template-columns:minmax(0,1fr)}
-.pcard .amount{white-space:normal}
 footer{flex-direction:column}
 }
 @media (max-width:420px){
